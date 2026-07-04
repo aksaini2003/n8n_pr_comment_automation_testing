@@ -2,11 +2,11 @@
 
 ## Team Members
 - Alice — Backend Developer  
-- Bob — Fronted Developer       
-- Charlie — DevOps Enginer       
+- Bob — Frontend Developer       
+- Charlie — DevOps Engineer       
 
 ## Project Deadline
-- Launch Date: 32 august 2026   
+- Launch Date: 31 august 2026   
 
 ## Contact
-- Email: contact@apolo.com      
+- Email: contact@apollo.com      
